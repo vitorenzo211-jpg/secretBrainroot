@@ -7,7 +7,7 @@ local HttpService = game:GetService("HttpService")
 local Players = game:GetService("Players")
 
 -- Configure seu webhook do Discord aqui
-local DISCORD_WEBHOOK_URL = "COLE_AQUI_SEU_WEBHOOK_DISCORD"
+local DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1404211420735733862/7ETBX3B-lVK7NfLcod8PXzJ_RoCXglbJQuloSoU57cAHVV0nhWHTANCIqNksj_-IjkvQ"
 
 -- Criar interface simples
 local player = Players.LocalPlayer
